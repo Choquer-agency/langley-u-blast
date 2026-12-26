@@ -124,8 +124,12 @@ class Handler(SimpleHTTPRequestHandler):
     def do_POST(self):
         try:
             origin=self.headers.get('Origin')
-            if origin and urlsplit(origin).netloc!=self.headers.get('Host'):
-                return self.answer({'error':'Same-origin request required.'},403)
+            public_origin = os.environ.get('UBLAST_PUBLIC_ORIGIN', '').rstrip('/')
+            if origin:
+                matches_origin = (origin == public_origin if public_origin else
+                                  urlsplit(origin).netloc == self.headers.get('Host'))
+                if not matches_origin:
+                    return self.answer({'error':'Same-origin request required.'},403)
             if self.headers.get_content_type()!='application/json':
                 return self.answer({'error':'JSON request required.'},415)
             size=int(self.headers.get('Content-Length',0))

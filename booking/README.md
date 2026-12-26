@@ -19,7 +19,7 @@ Customers receive their confirmation and private cancellation link on screen. Ou
 
 ## Local staff calendar
 
-Set UBLAST_STAFF_PASSWORD in the local server environment before starting the server, then visit /booking-staff/ on localhost. Log in to see one day of visits, allocate or release equipment blocks, move or cancel appointments, and record a pickup confirmation. The password is held in browser memory until reload or sign-out. Access to the staff API requires both a loopback client and the configured password. Keep the staging server off public reverse proxies. Customer confirmations are available only by their private booking token.
+Set UBLAST_STAFF_PASSWORD in the local server environment before starting the server, then visit /booking-staff/ on localhost. Log in to see one day of visits, allocate or release equipment blocks, move or cancel appointments, and record a pickup confirmation. The password is held in browser memory until reload or sign-out. Access to the staff API requires both a loopback client and the configured password. Keep the local staff instance private. For a shared HTTPS demo, run a separate loopback instance with its own demo database, set UBLAST_PUBLIC_ORIGIN to the exact external origin (scheme and host), and configure UBLAST_STAFF_PASSWORD to enable staff sign-in. Customer confirmations are available only by their private booking token.
 
 ## U-Blast CRM
 
