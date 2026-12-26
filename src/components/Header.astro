@@ -1,0 +1,17 @@
+---
+import ActionLink from "./ActionLink.astro";
+import RichNavigationMenu from "./ui/navigation-menu-06";
+import Brand from "./Brand.astro";
+---
+
+<a class="skip" href="#main">
+  Skip to content
+</a>
+<header class="navshell">
+  <div class="nav">
+    <Brand />
+    <RichNavigationMenu client:load />
+    <noscript><a href="/services/">Services</a></noscript>
+    <ActionLink href="/book/" label="Book a time slot" />
+  </div>
+</header>

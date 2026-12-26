@@ -1,0 +1,5 @@
+---
+interface Props { href: string; label: string; }
+const { href, label } = Astro.props;
+---
+<a class="btn action-link" href={href}><span>{label}</span><span class="action-arrow" aria-hidden="true">→</span></a>

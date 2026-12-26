@@ -1,0 +1,452 @@
+---
+import CalendarThree from "../components/ui/calendar-03";
+---
+<!doctype html>
+<html lang="en-CA">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Book a visit · Langley U-Blast</title>
+    <style is:global>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font:
+          16px/1.5 Arial,
+          sans-serif;
+        color: #191b1d;
+        background: #f2f5fa;
+      }
+      main {
+        max-width: 850px;
+        margin: auto;
+        padding: clamp(16px, 3vw, 32px);
+      }
+      h2 {
+        font: 700 clamp(25px, 4vw, 38px)/1.05 Arial;
+        margin: 0.3em 0 0.65em;
+      }
+      button,
+      input,
+      select {
+        font: inherit;
+      }
+      button {
+        cursor: pointer;
+      }
+      label {
+        display: grid;
+        gap: 4px;
+        font-weight: 600;
+      }
+      input,
+      select {
+        width: 100%;
+        min-width: 0;
+        background: white;
+        color: #18191a;
+        border: 1px solid #aaa59f;
+        border-radius: 3px;
+        padding: 9px;
+      }
+      .grid,
+      .paths {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+        margin: 14px 0;
+      }
+      .paths button {
+        background: #fff;
+        border: 1px solid #a39c98;
+        padding: 12px 15px;
+        text-align: left;
+      }
+      .paths button[aria-pressed="true"] {
+        border: 2px solid #164993;
+        background: #eef5ff;
+      }
+      .paths strong {
+        display: block;
+        font-size: 19px;
+      }
+      .action {
+        background: #17479b;
+        color: white;
+        border: 0;
+        border-radius: 3px;
+        padding: 12px 18px;
+        font-weight: 700;
+      }
+      .action:disabled {
+        opacity: 0.5;
+      }
+      .note {
+        color: #5a504c;
+        font-size: 14px;
+      }
+      #msg {
+        color: #913128;
+      }
+      :focus-visible {
+        outline: 3px solid #006db5;
+        outline-offset: 2px;
+      }
+      [hidden] {
+        display: none !important;
+      }
+      @media (max-width: 500px) {
+        .grid {
+          grid-template-columns: 1fr;
+        }
+        .paths {
+          gap: 8px;
+        }
+        .paths button {
+          padding: 10px;
+        }
+      }
+      .appointment-picker { display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);margin:24px 0;border:1px solid #d8d7d4;border-radius:12px;background:#fff;overflow:hidden; }
+      .month-panel,.time-panel { min-width:0;padding:clamp(14px,3vw,28px); }
+      .month-panel { display:grid;justify-content:center;align-content:start; }
+      .month-panel .rdp-root { --rdp-accent-color:#212320;--rdp-day-width:clamp(30px,4.8vw,43px);--rdp-day-height:42px;--rdp-day_button-width:var(--rdp-day-width);--rdp-day_button-height:39px;--rdp-day_button-border-radius:9px; }
+      .rdp-button_previous,.rdp-button_next { border-radius:7px; }
+      .month-panel .rdp-month_caption { justify-content:center;font-size:17px; }
+      .month-panel .rdp-selected .rdp-day_button { background:#232522;color:#fff; }
+      .time-panel { border-left:1px solid #dedbd6; text-align:center; }
+      .time-panel h3 { margin:0;font-size:17px; }
+      .timezone,.slot-status { font-size:13px;color:#686762;margin:4px 0 12px; }
+      .slot-status:empty { display:none; }
+      #openings { display:grid;gap:8px;max-height:235px;padding:2px 6px 4px;overscroll-behavior:contain; }
+      #openings button { border:1px solid #dbdbd8;border-radius:8px;background:white;min-height:38px;color:#222;font-weight:600;box-shadow:0 2px 3px #16171612; }
+      #openings button:hover { border-color:#777; }
+      #openings button[aria-pressed=true] { background:#232522;color:white;border-color:#232522; }
+      .paths button,input,select,.action { border-radius:8px; }
+      .paths button { border:1px solid #c3c2bd;padding:15px 18px; }
+      .paths button[aria-pressed=true] { border:1px solid #164993;box-shadow:inset 0 0 0 1px #164993; }
+      select { appearance:none;padding:10px 38px 10px 12px;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%23363835' stroke-width='1.6'%3E%3Cpath d='m4 6 4 4 4-4'/%3E%3C/svg%3E") right 13px center/no-repeat; }
+      .payment-note { color:#474943;max-width:60ch;font-size:15px; }
+      @media(max-width:620px) { .appointment-picker {grid-template-columns:1fr;} .time-panel {border-left:0;border-top:1px solid #dedbd6;} }
+      @media(max-width:620px) {
+        main { padding:16px; }
+        .month-panel { padding-inline:6px; }
+        .month-panel .rdp-root { --rdp-day-width:clamp(32px,11vw,44px);--rdp-day-height:44px;--rdp-day_button-height:44px;--rdp-nav_button-height:44px;--rdp-nav_button-width:44px; }
+        #openings button, input, select, .action { min-height:44px; }
+        .action { width:100%; }
+        #result { overflow-wrap:anywhere; }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h2>Choose your visit</h2>
+      <p class="note">
+        Staging calendar · Sample availability in Langley time. Use test
+        details.
+      </p>
+      <div id="editor">
+        <div class="paths">
+          <button id="diy" type="button">
+            <strong>U-BLAST</strong>Reserve a DIY cabinet
+          </button>
+          <button id="dropoff" type="button">
+            <strong>WE-BLAST</strong>Book a staffed drop-off
+          </button>
+        </div>
+        <form id="form">
+          <label>
+            What are you bringing?
+            <input
+              name="item"
+              maxlength="500"
+              required
+              placeholder="e.g. Four loose steel brackets"
+            />
+          </label>
+          <div class="grid" id="cab">
+            <label>
+              Cabinet workspace (W × D × H)
+              <select id="kind">
+                <option value="standard">Standard · 36″ × 30″ × 30″</option>
+                <option value="extended">Extended · up to 90″ × 30″ × 30″</option>
+              </select>
+            </label>
+            <label>
+              Session length
+              <select id="minutes">
+                <option value="30">30 minutes</option>
+                <option value="60" selected>1 hour</option>
+                {[2,3,4,5].map(hours => <option value={hours*60}>{hours} hours</option>)}
+              </select>
+            </label>
+          </div>
+          <input type="hidden" id="day" />
+          <input type="hidden" id="start" />
+          <CalendarThree client:only="react" />
+          <label id="pickuprow" hidden>
+            Preferred pickup (optional)
+            <input id="pickup" type="datetime-local" />
+          </label>
+          <div class="grid">
+            <label>
+              Your name
+              <input name="name" maxlength="160" autocomplete="name" required />
+            </label>
+            <label>
+              Email or phone
+              <input name="contact" maxlength="160" required />
+            </label>
+          </div>
+          <p id="tip" class="payment-note"></p>
+          <button class="action" id="submit">
+            Confirm reservation
+          </button>
+        </form>
+      </div>
+      <p role="status" id="msg" aria-live="polite"></p>
+      <section id="result" hidden>
+        <p id="details"></p>
+        <a id="manage" target="_blank" rel="noopener">
+          Private link to manage your booking
+        </a>
+        <details>
+          <summary>Change reservation time</summary>
+          <label>
+            New start in Langley time
+            <input id="newtime" type="datetime-local" step="1800" />
+          </label>
+          <p class="note">
+            Moving a drop-off clears its previous pickup arrangements.
+          </p>
+          <button id="move">Save new time</button>
+        </details>
+        <p>
+          <button id="cancel">Cancel reservation</button>
+        </p>
+      </section>
+    </main>
+    <script is:inline>
+      const $ = (id) => document.getElementById(id),
+        query = new URLSearchParams(location.search);
+      let lastPayload = "",
+        requestId = "",
+        path,
+        version = 0,
+        token = location.hash.slice(1),
+        pending = false;
+      const today = new Intl.DateTimeFormat("en-CA", {
+        timeZone: "America/Vancouver",
+        year: "numeric",
+        month: "2-digit",
+        day: "2-digit",
+      }).format(new Date());
+      $("day").min = today;
+      const firstDay = new Date(today + "T12:00:00");
+      if (firstDay.getDay() === 0) firstDay.setDate(firstDay.getDate() + 1);
+      $("day").value = [firstDay.getFullYear(), String(firstDay.getMonth()+1).padStart(2,"0"), String(firstDay.getDate()).padStart(2,"0")].join("-");
+      async function api(endpoint, payload) {
+        const r = await fetch(
+          "/api/booking/" + endpoint,
+          payload
+            ? {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify(payload),
+              }
+            : {},
+        );
+        const obj = await r.json();
+        if (!r.ok) throw Error(obj.error || "Calendar unavailable");
+        return obj;
+      }
+      const kind = () => (path === "diy" ? $("kind").value : "dropoff"),
+        minutes = () => (path === "diy" ? Number($("minutes").value) : 30);
+      const timeOf = (s) => s.slice(11, 16);
+      async function refresh() {
+        const v = ++version;
+        $("start").value = "";
+        $("submit").disabled = true;
+        $("msg").textContent = "";
+        function showTimes(times, message) {
+          $("day").dataset.availability = JSON.stringify({times, message});
+          $("day").dispatchEvent(new Event("availability"));
+        }
+        showTimes([], "Checking availability…");
+        try {
+          const times = await api(
+            "slots?" +
+              new URLSearchParams({
+                kind: kind(),
+                minutes: minutes(),
+                date: $("day").value,
+              }),
+          );
+          if (v !== version) return;
+          showTimes(times, times.length ? "" : "No openings. Choose another day.");
+        } catch (e) {
+          if (v === version) showTimes([], "Unable to load times. Select a date to retry.");
+        }
+      }
+      function track(event) {
+        parent.postMessage(
+          { type: "ublast:event", event, path },
+          location.origin,
+        );
+      }
+      $("start").onchange = () => {
+        $("submit").disabled = pending || !$("start").value;
+        track("slot_selected");
+      };
+      function choose(p) {
+        path = p;
+        track("path_selected");
+        for (const id of ["diy", "dropoff"])
+          $(id).setAttribute("aria-pressed", id === p);
+        $("cab").hidden = p !== "diy";
+        $("pickuprow").hidden = p === "diy";
+        $("tip").textContent =
+          p === "diy"
+            ? "Confirm to reserve your cabinet. Pay after your session for time used, with a 15-minute minimum and five-minute billing."
+            : "Confirm to reserve your drop-off. The crew will confirm your pickup time after reviewing the job. Pay at pickup.";
+        refresh();
+      }
+      for (const p of ["diy", "dropoff"]) $(p).onclick = () => choose(p);
+      for (const id of ["day", "minutes", "kind"]) $(id).onchange = refresh;
+      function display(message) {
+        $("editor").hidden = true;
+        $("result").hidden = false;
+        $("details").textContent = message;
+        $("manage").href = location.pathname + "#" + token;
+      }
+      $("form").onsubmit = async (e) => {
+        e.preventDefault();
+        if (pending || !$("start").value) return;
+        pending = true;
+        $("submit").disabled = true;
+        const p = {
+          ...Object.fromEntries(new FormData(e.target)),
+          kind: kind(),
+          minutes: minutes(),
+          start: $("start").value,
+          pickup: path === "dropoff" ? $("pickup").value : "",
+        };
+        if (!navigator.globalPrivacyControl && navigator.doNotTrack !== "1") {
+          try {
+            p.landing = sessionStorage.getItem("ublast-landing") || (parent === window ? "/booking-widget/" : "/book/");
+            p.bookingFrom = sessionStorage.getItem("ublast-book-from") || "";
+            p.submission = parent === window ? location.pathname : parent.location.pathname;
+            p.journey = JSON.parse(sessionStorage.getItem("ublast-journey") || "[]");
+            p.referrer = sessionStorage.getItem("ublast-referrer") || "";
+            p.device = parent.matchMedia("(max-width: 767px)").matches
+              ? "mobile"
+              : "desktop";
+          } catch {
+            /* A standalone embed can still reserve without attribution. */
+          }
+        }
+        const payload = JSON.stringify(p);
+        if (payload !== lastPayload) {
+          requestId = crypto.randomUUID();
+          lastPayload = payload;
+        }
+        p.request_id = requestId;
+        try {
+          const b = await api("create", p);
+          token = b.token;
+          location.hash = token;
+          $("msg").textContent = "Reservation confirmed.";
+          display(
+            (p.kind === "dropoff" ? "Drop-off" : "Cabinet session") +
+              " on " +
+              p.start.slice(0, 10) +
+              " at " +
+              timeOf(p.start) +
+              (p.kind === "dropoff"
+                ? p.pickup
+                  ? ". Requested pickup: " + p.pickup.replace("T", " ")
+                  : ". Pickup is flexible"
+                : " until " + timeOf(b.end)) +
+              ".",
+          );
+          parent.postMessage(
+            { type: "ublast_booking_confirmed", path },
+            location.origin,
+          );
+        } catch (err) {
+          await refresh();
+          $("msg").textContent = err.message;
+        } finally {
+          pending = false;
+          $("submit").disabled = !$("start").value;
+        }
+      };
+      $("move").onclick = async () => {
+        try {
+          const b = await api("move", { token, start: $("newtime").value });
+          $("details").textContent =
+            "Reservation moved to " +
+            b.start.slice(0, 10) +
+            " at " +
+            timeOf(b.start) +
+            ".";
+          $("msg").textContent = "New time confirmed.";
+        } catch (err) {
+          $("msg").textContent = err.message;
+        }
+      };
+      $("cancel").onclick = async () => {
+        if (!confirm("Cancel this reservation and release the time?")) return;
+        try {
+          await api("cancel", { token });
+          $("result").hidden = true;
+          $("msg").textContent = "Reservation cancelled.";
+        } catch (err) {
+          $("msg").textContent = err.message;
+        }
+      };
+      async function openReservation() {
+        try {
+          const r = await api("details", { token });
+          if (r.status === "cancelled") {
+            $("editor").hidden = true;
+            $("msg").textContent = "This reservation has been cancelled.";
+            return;
+          }
+          let info =
+            (r.kind === "dropoff" ? "Drop-off" : "DIY cabinet session") +
+            " on " +
+            r.start.slice(0, 10) +
+            " at " +
+            timeOf(r.start);
+          if (r.kind === "dropoff") {
+            info += r.confirmed
+              ? ". Confirmed pickup: " + r.confirmed.replace("T", " ")
+              : r.requested
+                ? ". Pickup requested: " + r.requested.replace("T", " ")
+                : ". Pickup is flexible";
+          } else {
+            info += " until " + timeOf(r.end);
+          }
+          display(info + ".");
+        } catch (e) {
+          $("editor").hidden = true;
+          $("msg").textContent = e.message;
+        }
+      }
+      if (token) openReservation();
+      else choose(query.get("path") === "dropoff" ? "dropoff" : "diy");
+      new ResizeObserver(() =>
+        parent.postMessage(
+          {
+            type: "ublast_booking_height",
+            height: Math.ceil(document.querySelector("main").getBoundingClientRect().height),
+          },
+          location.origin,
+        ),
+      ).observe(document.querySelector("main"));
+    </script>
+  </body>
+</html>

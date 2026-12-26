@@ -1,0 +1,486 @@
+{
+  "S01": {
+    "label": "Home",
+    "intro": "Reserve a DIY sandblasting cabinet in Langley, BC or book a staffed drop-off. Explore rates, media and cabinet fit before your visit.",
+    "questions": [],
+    "related": [],
+    "action": {
+      "href": "/book/",
+      "label": "Book a time slot"
+    }
+  },
+  "S02": {
+    "label": "Services",
+    "intro": "Bring the part to our Langley shop. Choose a cabinet for hands-on work, a staffed drop-off for loose parts, or the Big Bay for frames and trailers.",
+    "questions": [
+      {
+        "title": "Who does the blasting?",
+        "copy": "Choose U-BLAST to run the cabinet yourself. With WE-BLAST, a member of the crew handles your parts."
+      },
+      {
+        "title": "Which service fits my project?",
+        "copy": "Start with the size, material and finish. Our project and media guides below help you narrow the options."
+      }
+    ],
+    "related": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "action": {
+      "href": "/book/",
+      "label": "Book a time slot"
+    }
+  },
+  "S03": {
+    "label": "DIY cabinets",
+    "intro": "Work on your own parts in a shop blasting cabinet. Reserve 30 minutes to five hours and choose a finish with help from the crew.",
+    "questions": [
+      {
+        "title": "What comes with cabinet time?",
+        "copy": "Standard media, disposable gloves and ear plugs are included in the published DIY rate. Specialty media carry an extra charge."
+      },
+      {
+        "title": "How long should I book?",
+        "copy": "A short session suits a familiar part. Allow an hour for a first visit. Coating thickness, part shape and the finish you want all affect working time."
+      }
+    ],
+    "related": [
+      14,
+      15,
+      18
+    ],
+    "action": {
+      "href": "/book/?path=diy",
+      "label": "Reserve a cabinet"
+    }
+  },
+  "S04": {
+    "label": "Staffed drop-offs",
+    "intro": "Leave loose parts with the Langley crew for staff-operated cabinet blasting. Choose a drop-off slot and tell us when you would like to pick them up.",
+    "questions": [
+      {
+        "title": "When can I collect my parts?",
+        "copy": "Your reservation holds a drop-off time. The crew reviews the work and confirms a pickup time with you."
+      },
+      {
+        "title": "What should I bring?",
+        "copy": "Include the part dimensions, quantity and desired finish. Point out threads, machined surfaces and areas that should keep their existing finish."
+      }
+    ],
+    "related": [
+      5,
+      14,
+      10
+    ],
+    "action": {
+      "href": "/book/?path=dropoff",
+      "label": "Book a drop-off"
+    }
+  },
+  "S05": {
+    "label": "Big Bay",
+    "intro": "Our staff-operated Big Bay accommodates larger pieces including light vehicle frames, bodies and utility trailers. Check your dimensions with the crew before hauling anything in.",
+    "questions": [
+      {
+        "title": "Will my trailer fit?",
+        "copy": "The published bay opening is 15 feet wide by 12 feet tall. The shop lists trailers up to 20 feet long. The crew must also check access, handling and condition."
+      },
+      {
+        "title": "Which projects need a referral?",
+        "copy": "The bay excludes heavy transport equipment, dump trailers and antifouling-coated hulls. Ask the shop about an unusual frame or a running vehicle before you travel."
+      }
+    ],
+    "related": [
+      20,
+      14,
+      4
+    ],
+    "action": {
+      "href": "/contact/",
+      "label": "Check Big Bay fit"
+    }
+  },
+  "S06": {
+    "label": "Automotive parts",
+    "intro": "Clean rust and old coatings from loose automotive components. Suspension brackets, housings and disassembled parts need different finishes depending on their next use.",
+    "questions": [
+      {
+        "title": "What should I identify?",
+        "copy": "Tell the crew which surfaces mate with another part and which will be painted. Bring clean, dry parts and check preparation requirements before disassembly."
+      },
+      {
+        "title": "Can I bring a whole frame?",
+        "copy": "Cabinets work for movable components. Send frame dimensions to the Big Bay crew before arranging transport."
+      }
+    ],
+    "related": [
+      3,
+      4,
+      5
+    ],
+    "action": {
+      "href": "/book/",
+      "label": "Book a time slot"
+    }
+  },
+  "S07": {
+    "label": "Rust & paint removal",
+    "intro": "Remove rust or old paint from metal parts and prepare the surface for its next finish. Bring a bracket, fitting or batch of components to the shop.",
+    "questions": [
+      {
+        "title": "Which finish should I ask for?",
+        "copy": "Tell us whether the part will be painted, coated or left exposed. A rough profile and a bright satin surface serve different purposes."
+      },
+      {
+        "title": "How much time will it take?",
+        "copy": "Deep corrosion and layered coatings can take longer than light surface rust. A test area helps establish the finish and pace."
+      }
+    ],
+    "related": [
+      10,
+      14,
+      4
+    ],
+    "action": {
+      "href": "/book/",
+      "label": "Book a time slot"
+    }
+  },
+  "S08": {
+    "label": "Wood & furniture",
+    "intro": "Wood species, grain and the existing finish determine whether a furniture component can be blasted. Start with a loose door, panel or representative sample.",
+    "questions": [
+      {
+        "title": "Will blasting change the grain?",
+        "copy": "Soft fibres can erode more quickly than hard grain. The crew can assess a discreet sample before a visible face or detailed moulding is treated."
+      },
+      {
+        "title": "Will my piece fit?",
+        "copy": "Measure the longest dimension and opening clearance. Ask about a sample and cabinet fit before bringing a complete piece of furniture."
+      }
+    ],
+    "related": [
+      12,
+      15,
+      20
+    ],
+    "action": {
+      "href": "/contact/",
+      "label": "Check your piece"
+    }
+  },
+  "S09": {
+    "label": "Glass etching",
+    "intro": "A blasting cabinet can etch a frosted surface into suitable glass. Discuss the glass, dimensions and pattern before bringing a finished piece.",
+    "questions": [
+      {
+        "title": "What determines the pattern?",
+        "copy": "A protected area keeps its original finish while exposed areas are etched. Ask the crew about masking and stencil preparation for your design."
+      },
+      {
+        "title": "Can I test a finish?",
+        "copy": "Bring a representative offcut if you have one. Confirm acceptance of your glass type and the size of the cabinet opening."
+      }
+    ],
+    "related": [
+      10,
+      15,
+      20
+    ],
+    "action": {
+      "href": "/contact/",
+      "label": "Ask about glass"
+    }
+  },
+  "S10": {
+    "label": "Blasting media",
+    "intro": "Choose an abrasive by the surface you have and the finish you want. The crew can help match your part to a loaded cabinet.",
+    "questions": [
+      {
+        "title": "What standard media are available?",
+        "copy": "Coarse mineral gives harder metals a profile for paint. Crushed glass strips coatings in a range of grades. Glass bead gives a satin appearance, and walnut shell suits selected cleaning jobs."
+      },
+      {
+        "title": "What about specialty finishes?",
+        "copy": "Soda and aluminum oxide have separate charges. Soda is used for gentler cleaning, while aluminum oxide can leave a stronger profile on hard metal or etch glass. Ask about availability before reserving."
+      }
+    ],
+    "related": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "action": {
+      "href": "/book/",
+      "label": "Book a time slot"
+    }
+  },
+  "S11": {
+    "label": "Glass bead",
+    "intro": "Glass bead blasting can leave a bright satin finish on suitable metal parts. Bring a loose component and tell us how it will be used after blasting.",
+    "questions": [
+      {
+        "title": "How does bead differ from crushed glass?",
+        "copy": "Round glass beads peen the surface. Angular crushed glass cuts differently and can leave a more textured profile."
+      },
+      {
+        "title": "Can I match an existing finish?",
+        "copy": "Bring a sample or an inconspicuous test area. Alloy, previous damage and coating condition affect the result."
+      }
+    ],
+    "related": [
+      10,
+      6,
+      3
+    ],
+    "action": {
+      "href": "/book/",
+      "label": "Book a time slot"
+    }
+  },
+  "S12": {
+    "label": "Soda blasting",
+    "intro": "Soda is a specialty blasting medium used for selected delicate cleaning and wood projects. Check part suitability and cabinet availability before your visit.",
+    "questions": [
+      {
+        "title": "Where does soda work well?",
+        "copy": "The shop uses soda for selected engine components and wood. Discuss residue removal and final preparation with the crew."
+      },
+      {
+        "title": "Is there an additional charge?",
+        "copy": "Published rates list a soda surcharge and a cleaning fee when a specially cleaned cabinet is needed. Review the rate card before booking."
+      }
+    ],
+    "related": [
+      14,
+      8,
+      4
+    ],
+    "action": {
+      "href": "/book/",
+      "label": "Book a time slot"
+    }
+  },
+  "S13": {
+    "label": "Walnut shell",
+    "intro": "Walnut shell media can lift deposits and selected coatings from loose components. Describe your substrate and the surface you want to preserve.",
+    "questions": [
+      {
+        "title": "Which parts can I bring?",
+        "copy": "The shop lists selected metals, fibreglass and some plastics and woods. An offcut or sample makes suitability easier to assess."
+      },
+      {
+        "title": "Can you clean engine parts?",
+        "copy": "Ask about loose components such as valves and pistons. This cabinet service is for parts brought to the shop."
+      }
+    ],
+    "related": [
+      6,
+      10,
+      3
+    ],
+    "action": {
+      "href": "/book/",
+      "label": "Book a time slot"
+    }
+  },
+  "S14": {
+    "label": "Rates",
+    "intro": "Compare cabinet time, staff-operated work and Big Bay charges. Time reserved and time billed are separate.",
+    "questions": [
+      {
+        "title": "How is a DIY session billed?",
+        "copy": "At the published $78 hourly rate, 25 billed minutes comes to $32.50 before taxes and extras. The minimum is 15 minutes."
+      },
+      {
+        "title": "What are the specialty charges?",
+        "copy": "Published soda and aluminum oxide charges are $15 per hour with a $15 minimum. Soda can also require a $15 initial cabinet cleaning fee."
+      }
+    ],
+    "related": [
+      3,
+      4,
+      5
+    ],
+    "action": {
+      "href": "/book/",
+      "label": "Book a time slot"
+    }
+  },
+  "S15": {
+    "label": "Cabinet fit",
+    "intro": "Measure the part at its longest, widest and tallest points. A piece must pass through the door and leave room to work inside.",
+    "questions": [
+      {
+        "title": "What are the cabinet dimensions?",
+        "copy": "The published shop tour lists standard working dimensions around 75 × 75 × 92 cm. Extended cabinets have widths up to 230 cm. Working dimensions alone do not establish door clearance."
+      },
+      {
+        "title": "What if it is an awkward shape?",
+        "copy": "Call with overall dimensions, weight and protruding features. Staff can check the door opening and turning space or suggest Big Bay assessment."
+      }
+    ],
+    "related": [
+      5,
+      20,
+      3
+    ],
+    "action": {
+      "href": "/book/",
+      "label": "Book a time slot"
+    }
+  },
+  "S16": {
+    "label": "Projects",
+    "intro": "Explore the surfaces the shop works on, from weathered metal to old furniture finishes. Use a reference finish to describe the result you want.",
+    "questions": [
+      {
+        "title": "What should I compare?",
+        "copy": "Look at the substrate, starting condition and surface profile. Similar-looking parts can respond differently to the same media."
+      },
+      {
+        "title": "How do I get a comparable finish?",
+        "copy": "Bring the crew a photograph or sample and identify the surface that matters most. A test area helps set expectations."
+      }
+    ],
+    "related": [
+      7,
+      8,
+      11
+    ],
+    "action": {
+      "href": "/book/",
+      "label": "Book a time slot"
+    }
+  },
+  "S17": {
+    "label": "First visit FAQ",
+    "intro": "Bring your part dimensions and an idea of the finish you want. Here are the first questions to settle before a cabinet session or staffed drop-off.",
+    "questions": [
+      {
+        "title": "What is sandblasting?",
+        "copy": "Blasting uses a stream of abrasive media to clean or texture a surface. The cabinet contains the work while the operator controls which areas are treated."
+      },
+      {
+        "title": "How long does sandblasting take?",
+        "copy": "Size, access and the condition of the coating all matter. Reserve 30 minutes to five hours for DIY. For staffed work, request a pickup time and the crew will confirm it."
+      }
+    ],
+    "related": [
+      14,
+      15,
+      18
+    ],
+    "action": {
+      "href": "/book/",
+      "label": "Book a time slot"
+    }
+  },
+  "S18": {
+    "label": "Shop safety",
+    "intro": "Tell staff about the part, its coating and any unknown residues before loading a cabinet. First-time visitors should receive a shop orientation.",
+    "questions": [
+      {
+        "title": "What do I check before starting?",
+        "copy": "Ask staff which cabinet is appropriate and follow their instructions for eye, hearing and skin protection. Staff must assess unknown coatings before work begins."
+      },
+      {
+        "title": "Where do I get help?",
+        "copy": "Pause and ask staff if the equipment behaves unexpectedly or you are unsure how to handle your piece. Staff operate all Big Bay jobs."
+      }
+    ],
+    "related": [
+      15,
+      3,
+      20
+    ],
+    "action": {
+      "href": "/book/",
+      "label": "Book a time slot"
+    }
+  },
+  "S19": {
+    "label": "Visit",
+    "intro": "Find the shop at 20677 Langley By-Pass in Langley, British Columbia. Check your booking time and plan for loading before you travel.",
+    "questions": [
+      {
+        "title": "When is the shop open?",
+        "copy": "Published hours are Monday through Saturday, 8:30 am–4:30 pm. Closed Sunday. Call before visiting on a holiday."
+      },
+      {
+        "title": "Bringing something large?",
+        "copy": "Contact the crew before hauling a trailer, frame or heavy part. Staff can confirm bay access and handling."
+      }
+    ],
+    "related": [
+      5,
+      15,
+      21
+    ],
+    "action": {
+      "href": "https://www.google.com/maps/search/?api=1&query=20677+Langley+By-Pass+Langley+BC",
+      "label": "Get directions"
+    }
+  },
+  "S20": {
+    "label": "Contact",
+    "intro": "Ask the shop about an unusual material, an oversized part or a finish you want to match. Have the dimensions and quantity to hand.",
+    "questions": [
+      {
+        "title": "Can I reserve online?",
+        "copy": "Book directly for routine DIY cabinet time or a staffed drop-off. Use the shop phone for fit and suitability questions."
+      },
+      {
+        "title": "What helps the crew assess my part?",
+        "copy": "Describe its size, approximate weight, material and existing coating. Mention any surfaces that must remain untouched."
+      }
+    ],
+    "related": [
+      19,
+      15,
+      21
+    ],
+    "action": {
+      "href": "tel:+16045300866",
+      "label": "Call the shop"
+    }
+  },
+  "S21": {
+    "label": "Book a time slot",
+    "intro": "Choose a DIY cabinet session or book a drop-off for the crew. No payment is taken when you reserve.",
+    "questions": [],
+    "related": [],
+    "action": {
+      "href": "/book/",
+      "label": "Book a time slot"
+    }
+  },
+  "S22": {
+    "label": "Privacy",
+    "intro": "Booking information helps the shop arrange your visit and communicate about the work.",
+    "questions": [
+      {
+        "title": "Booking details",
+        "copy": "The shop uses the contact and project details you provide to manage appointments, cancellations and pickup arrangements."
+      },
+      {
+        "title": "Questions about your information?",
+        "copy": "Contact Langley U-Blast at 604-530-0866 with questions about a reservation or a request concerning your details."
+      }
+    ],
+    "related": [
+      20
+    ],
+    "action": {
+      "href": "/contact/",
+      "label": "Contact the shop"
+    }
+  }
+}

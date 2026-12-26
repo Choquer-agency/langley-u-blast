@@ -1,0 +1,256 @@
+{
+  "tool": "built-in image_gen",
+  "purpose": "Fictional decorative CRM avatars, unrelated to lead appearance",
+  "prompts": [
+    {
+      "file": "avatar-1.jpg",
+      "prompt": "Use case: stylized-concept. Single fictional friendly adult 3D toy avatar; wavy dark hair, clear glasses, red t-shirt, ivory background. Centered head-and-shoulders, soft light, clean shapes, no text.",
+      "gender": "female"
+    },
+    {
+      "file": "avatar-2.jpg",
+      "prompt": "Use case: stylized-concept. Asset: single square CRM profile avatar portrait. A friendly adult masculine character, tousled chestnut hair, mint green zip hoodie, peach skin, orange studio backdrop. Original fictional adult character, playful polished 3D toy animation style, rounded oversized head and big expressive dark eyes, subtle small friendly smile, clay-like softly shaded skin, sculpted detailed hair. Head and shoulders centered looking forward, full hair silhouette inside frame with 12% headroom, soft diffuse studio lighting, clean minimal background, readable at 32 pixels. Same cohesive series as a cute 3D woman with clear glasses and a red tee on ivory. No text, logos, watermark, props, collage or border. Do not resemble a real person.",
+      "gender": "male"
+    },
+    {
+      "file": "avatar-3.jpg",
+      "prompt": "Use case: stylized-concept. Asset: single square CRM profile avatar portrait. A friendly adult feminine character, deep brown skin, short sculpted coily black hair, coral sweatshirt, pale lilac studio backdrop. Original fictional adult character, playful polished 3D toy animation style, rounded oversized head and big expressive dark eyes, subtle small friendly smile, clay-like softly shaded skin, sculpted detailed hair. Head and shoulders centered looking forward, full hair silhouette inside frame with 12% headroom, soft diffuse studio lighting, clean minimal background, readable at 32 pixels. Same cohesive series as a cute 3D woman with clear glasses and a red tee on ivory. No text, logos, watermark, props, collage or border. Do not resemble a real person.",
+      "gender": "female"
+    },
+    {
+      "file": "avatar-4.jpg",
+      "prompt": "Use case: stylized-concept. Asset: single square CRM profile avatar portrait. A friendly adult masculine character, warm medium brown skin, neatly cropped black hair and round glasses, dark blue crewneck shirt, pale buttery yellow studio backdrop. Original fictional adult character, playful polished 3D toy animation style, rounded oversized head and big expressive dark eyes, subtle small friendly smile, clay-like softly shaded skin, sculpted detailed hair. Head and shoulders centered looking forward, full hair silhouette inside frame with 12% headroom, soft diffuse studio lighting, clean minimal background, readable at 32 pixels. Same cohesive series as a cute 3D woman with clear glasses and a red tee on ivory. No text, logos, watermark, props, collage or border. Do not resemble a real person.",
+      "gender": "male"
+    },
+    {
+      "file": "avatar-5.jpg",
+      "prompt": "Use case: stylized-concept. Asset: single square CRM profile avatar portrait. A friendly adult feminine character, light skin with freckles, short copper-red bob hair, sage green sweater, soft pale blue studio backdrop. Original fictional adult character, playful polished 3D toy animation style, rounded oversized head and big expressive dark eyes, subtle small friendly smile, clay-like softly shaded skin, sculpted detailed hair. Head and shoulders centered looking forward, full hair silhouette inside frame with 12% headroom, soft diffuse studio lighting, clean minimal background, readable at 32 pixels. Same cohesive series as a cute 3D woman with clear glasses and a red tee on ivory. No text, logos, watermark, props, collage or border. Do not resemble a real person.",
+      "gender": "female"
+    },
+    {
+      "file": "avatar-6.jpg",
+      "gender": "male",
+      "prompt": "Use case: stylized-concept. Single square CRM avatar portrait. One friendly fictional adult man with medium brown skin, close-cropped curls, terracotta sweatshirt, ivory backdrop. Playful polished 3D toy animation, rounded oversized head, expressive large dark eyes, small gentle smile, soft clay-like shaded skin, detailed sculpted hair. Centered head-and-shoulders looking forward, full hair inside frame with breathing room, soft studio light and clean minimal backdrop. Cohesive with cute 3D character avatars, readable at 32px. No text, logo, watermark, collage, props, or border. Original fictional character, not a real likeness."
+    },
+    {
+      "file": "avatar-7.jpg",
+      "gender": "male",
+      "prompt": "Use case: stylized-concept. Single square CRM avatar portrait. One friendly fictional adult man with fair skin, sandy blond side-parted hair, sky blue sweater, pale peach backdrop. Playful polished 3D toy animation, rounded oversized head, expressive large dark eyes, small gentle smile, soft clay-like shaded skin, detailed sculpted hair. Centered head-and-shoulders looking forward, full hair inside frame with breathing room, soft studio light and clean minimal backdrop. Cohesive with cute 3D character avatars, readable at 32px. No text, logo, watermark, collage, props, or border. Original fictional character, not a real likeness."
+    },
+    {
+      "file": "avatar-8.jpg",
+      "gender": "male",
+      "prompt": "Use case: stylized-concept. Single square CRM avatar portrait. One friendly fictional adult man with deep brown skin, short natural hair, round tortoiseshell glasses, mustard hoodie, mint backdrop. Playful polished 3D toy animation, rounded oversized head, expressive large dark eyes, small gentle smile, soft clay-like shaded skin, detailed sculpted hair. Centered head-and-shoulders looking forward, full hair inside frame with breathing room, soft studio light and clean minimal backdrop. Cohesive with cute 3D character avatars, readable at 32px. No text, logo, watermark, collage, props, or border. Original fictional character, not a real likeness."
+    },
+    {
+      "file": "avatar-9.jpg",
+      "gender": "male",
+      "prompt": "Use case: stylized-concept. Single square CRM avatar portrait. One friendly fictional adult man with olive skin, thick wavy black hair, neat short beard, cream t-shirt, dusty blue backdrop. Playful polished 3D toy animation, rounded oversized head, expressive large dark eyes, small gentle smile, soft clay-like shaded skin, detailed sculpted hair. Centered head-and-shoulders looking forward, full hair inside frame with breathing room, soft studio light and clean minimal backdrop. Cohesive with cute 3D character avatars, readable at 32px. No text, logo, watermark, collage, props, or border. Original fictional character, not a real likeness."
+    },
+    {
+      "file": "avatar-10.jpg",
+      "gender": "male",
+      "prompt": "Use case: stylized-concept. Single square CRM avatar portrait. One friendly fictional adult man with warm tan skin, straight dark hair brushed to the side, orange sweatshirt, pale lavender backdrop. Playful polished 3D toy animation, rounded oversized head, expressive large dark eyes, small gentle smile, soft clay-like shaded skin, detailed sculpted hair. Centered head-and-shoulders looking forward, full hair inside frame with breathing room, soft studio light and clean minimal backdrop. Cohesive with cute 3D character avatars, readable at 32px. No text, logo, watermark, collage, props, or border. Original fictional character, not a real likeness."
+    },
+    {
+      "file": "avatar-11.jpg",
+      "gender": "male",
+      "prompt": "Use case: stylized-concept. Single square CRM avatar portrait. One friendly fictional adult man with fair freckled skin, curly red hair, forest green t-shirt, butter yellow backdrop. Playful polished 3D toy animation, rounded oversized head, expressive large dark eyes, small gentle smile, soft clay-like shaded skin, detailed sculpted hair. Centered head-and-shoulders looking forward, full hair inside frame with breathing room, soft studio light and clean minimal backdrop. Cohesive with cute 3D character avatars, readable at 32px. No text, logo, watermark, collage, props, or border. Original fictional character, not a real likeness."
+    },
+    {
+      "file": "avatar-12.jpg",
+      "gender": "male",
+      "prompt": "Use case: stylized-concept. Single square CRM avatar portrait. One friendly fictional adult man with medium brown skin, bald head, neatly trimmed beard, teal sweatshirt, pale coral backdrop. Playful polished 3D toy animation, rounded oversized head, expressive large dark eyes, small gentle smile, soft clay-like shaded skin, detailed sculpted hair. Centered head-and-shoulders looking forward, full hair inside frame with breathing room, soft studio light and clean minimal backdrop. Cohesive with cute 3D character avatars, readable at 32px. No text, logo, watermark, collage, props, or border. Original fictional character, not a real likeness."
+    },
+    {
+      "file": "avatar-13.jpg",
+      "gender": "male",
+      "prompt": "Use case: stylized-concept. Single square CRM avatar portrait. One friendly fictional adult man with light skin, silver wavy hair, oval glasses, navy cardigan, soft sage backdrop. Playful polished 3D toy animation, rounded oversized head, expressive large dark eyes, small gentle smile, soft clay-like shaded skin, detailed sculpted hair. Centered head-and-shoulders looking forward, full hair inside frame with breathing room, soft studio light and clean minimal backdrop. Cohesive with cute 3D character avatars, readable at 32px. No text, logo, watermark, collage, props, or border. Original fictional character, not a real likeness."
+    },
+    {
+      "file": "avatar-14.jpg",
+      "gender": "male",
+      "prompt": "Use case: stylized-concept. Single square CRM avatar portrait. One friendly fictional adult man with deep brown skin, short twists, soft pink hoodie, warm ivory backdrop. Playful polished 3D toy animation, rounded oversized head, expressive large dark eyes, small gentle smile, soft clay-like shaded skin, detailed sculpted hair. Centered head-and-shoulders looking forward, full hair inside frame with breathing room, soft studio light and clean minimal backdrop. Cohesive with cute 3D character avatars, readable at 32px. No text, logo, watermark, collage, props, or border. Original fictional character, not a real likeness."
+    },
+    {
+      "file": "avatar-15.jpg",
+      "gender": "male",
+      "prompt": "Use case: stylized-concept. Single square CRM avatar portrait. One friendly fictional adult man with olive skin, short chestnut curls, thin mustache, burgundy crewneck, pale blue backdrop. Playful polished 3D toy animation, rounded oversized head, expressive large dark eyes, small gentle smile, soft clay-like shaded skin, detailed sculpted hair. Centered head-and-shoulders looking forward, full hair inside frame with breathing room, soft studio light and clean minimal backdrop. Cohesive with cute 3D character avatars, readable at 32px. No text, logo, watermark, collage, props, or border. Original fictional character, not a real likeness."
+    },
+    {
+      "file": "avatar-16.jpg",
+      "gender": "male",
+      "prompt": "Use case: stylized-concept. Single square CRM avatar portrait. One friendly fictional adult man with fair skin, black quiff hair, clear glasses, ochre sweater, soft peach backdrop. Playful polished 3D toy animation, rounded oversized head, expressive large dark eyes, small gentle smile, soft clay-like shaded skin, detailed sculpted hair. Centered head-and-shoulders looking forward, full hair inside frame with breathing room, soft studio light and clean minimal backdrop. Cohesive with cute 3D character avatars, readable at 32px. No text, logo, watermark, collage, props, or border. Original fictional character, not a real likeness."
+    },
+    {
+      "file": "avatar-17.jpg",
+      "gender": "male",
+      "prompt": "Use case: stylized-concept. Single square CRM avatar portrait. One friendly fictional adult man with warm brown skin, shoulder-length dark wavy hair, mint t-shirt, lavender backdrop. Playful polished 3D toy animation, rounded oversized head, expressive large dark eyes, small gentle smile, soft clay-like shaded skin, detailed sculpted hair. Centered head-and-shoulders looking forward, full hair inside frame with breathing room, soft studio light and clean minimal backdrop. Cohesive with cute 3D character avatars, readable at 32px. No text, logo, watermark, collage, props, or border. Original fictional character, not a real likeness."
+    },
+    {
+      "file": "avatar-18.jpg",
+      "gender": "male",
+      "prompt": "Use case: stylized-concept. Single square CRM avatar portrait. One friendly fictional adult man with light tan skin, short salt-and-pepper hair, stubble beard, rust hoodie, cream backdrop. Playful polished 3D toy animation, rounded oversized head, expressive large dark eyes, small gentle smile, soft clay-like shaded skin, detailed sculpted hair. Centered head-and-shoulders looking forward, full hair inside frame with breathing room, soft studio light and clean minimal backdrop. Cohesive with cute 3D character avatars, readable at 32px. No text, logo, watermark, collage, props, or border. Original fictional character, not a real likeness."
+    },
+    {
+      "file": "avatar-19.jpg",
+      "gender": "male",
+      "prompt": "Use case: stylized-concept. Single square CRM avatar portrait. One friendly fictional adult man with deep brown skin, smooth shaved head, round black glasses, pale blue sweatshirt, warm yellow backdrop. Playful polished 3D toy animation, rounded oversized head, expressive large dark eyes, small gentle smile, soft clay-like shaded skin, detailed sculpted hair. Centered head-and-shoulders looking forward, full hair inside frame with breathing room, soft studio light and clean minimal backdrop. Cohesive with cute 3D character avatars, readable at 32px. No text, logo, watermark, collage, props, or border. Original fictional character, not a real likeness."
+    },
+    {
+      "file": "avatar-20.jpg",
+      "gender": "male",
+      "prompt": "Use case: stylized-concept. Single square CRM avatar portrait. One friendly fictional adult man with fair skin, messy copper hair, charcoal crewneck, soft mint backdrop. Playful polished 3D toy animation, rounded oversized head, expressive large dark eyes, small gentle smile, soft clay-like shaded skin, detailed sculpted hair. Centered head-and-shoulders looking forward, full hair inside frame with breathing room, soft studio light and clean minimal backdrop. Cohesive with cute 3D character avatars, readable at 32px. No text, logo, watermark, collage, props, or border. Original fictional character, not a real likeness."
+    },
+    {
+      "file": "avatar-21.jpg",
+      "gender": "male",
+      "prompt": "Use case: stylized-concept. Single square CRM avatar portrait. One friendly fictional adult man with olive skin, tight dark curls and tidy beard, pale lavender shirt, peach backdrop. Playful polished 3D toy animation, rounded oversized head, expressive large dark eyes, small gentle smile, soft clay-like shaded skin, detailed sculpted hair. Centered head-and-shoulders looking forward, full hair inside frame with breathing room, soft studio light and clean minimal backdrop. Cohesive with cute 3D character avatars, readable at 32px. No text, logo, watermark, collage, props, or border. Original fictional character, not a real likeness."
+    },
+    {
+      "file": "avatar-22.jpg",
+      "gender": "male",
+      "prompt": "Use case: stylized-concept. Single square CRM avatar portrait. One friendly fictional adult man with medium tan skin, straight jet black hair, oval glasses, sage overshirt, pale blue backdrop. Playful polished 3D toy animation, rounded oversized head, expressive large dark eyes, small gentle smile, soft clay-like shaded skin, detailed sculpted hair. Centered head-and-shoulders looking forward, full hair inside frame with breathing room, soft studio light and clean minimal backdrop. Cohesive with cute 3D character avatars, readable at 32px. No text, logo, watermark, collage, props, or border. Original fictional character, not a real likeness."
+    },
+    {
+      "file": "avatar-23.jpg",
+      "gender": "male",
+      "prompt": "Use case: stylized-concept. Single square CRM avatar portrait. One friendly fictional adult man with light brown skin, short brown hair with silver temples, coral t-shirt, ivory backdrop. Playful polished 3D toy animation, rounded oversized head, expressive large dark eyes, small gentle smile, soft clay-like shaded skin, detailed sculpted hair. Centered head-and-shoulders looking forward, full hair inside frame with breathing room, soft studio light and clean minimal backdrop. Cohesive with cute 3D character avatars, readable at 32px. No text, logo, watermark, collage, props, or border. Original fictional character, not a real likeness."
+    },
+    {
+      "file": "avatar-24.jpg",
+      "gender": "male",
+      "prompt": "Use case: stylized-concept. Single square CRM avatar portrait. One friendly fictional adult man with fair skin, short blond curls, navy hoodie, pale lilac backdrop. Playful polished 3D toy animation, rounded oversized head, expressive large dark eyes, small gentle smile, soft clay-like shaded skin, detailed sculpted hair. Centered head-and-shoulders looking forward, full hair inside frame with breathing room, soft studio light and clean minimal backdrop. Cohesive with cute 3D character avatars, readable at 32px. No text, logo, watermark, collage, props, or border. Original fictional character, not a real likeness."
+    },
+    {
+      "file": "avatar-25.jpg",
+      "gender": "male",
+      "prompt": "Use case: stylized-concept. Single square CRM avatar portrait. One friendly fictional adult man with deep warm brown skin, high-top short coily hair, emerald sweatshirt, peach backdrop. Playful polished 3D toy animation, rounded oversized head, expressive large dark eyes, small gentle smile, soft clay-like shaded skin, detailed sculpted hair. Centered head-and-shoulders looking forward, full hair inside frame with breathing room, soft studio light and clean minimal backdrop. Cohesive with cute 3D character avatars, readable at 32px. No text, logo, watermark, collage, props, or border. Original fictional character, not a real likeness."
+    },
+    {
+      "file": "avatar-26.jpg",
+      "gender": "male",
+      "prompt": "Use case: stylized-concept. Single square CRM avatar portrait. One friendly fictional adult man with olive skin, chestnut hair tied in a small bun, subtle stubble, mustard shirt, mint backdrop. Playful polished 3D toy animation, rounded oversized head, expressive large dark eyes, small gentle smile, soft clay-like shaded skin, detailed sculpted hair. Centered head-and-shoulders looking forward, full hair inside frame with breathing room, soft studio light and clean minimal backdrop. Cohesive with cute 3D character avatars, readable at 32px. No text, logo, watermark, collage, props, or border. Original fictional character, not a real likeness."
+    },
+    {
+      "file": "avatar-27.jpg",
+      "gender": "male",
+      "prompt": "Use case: stylized-concept. Single square CRM avatar portrait. One friendly fictional adult man with light freckled skin, short dark brown hair, round green glasses, pale blue polo shirt, peach backdrop. Playful polished 3D toy animation, rounded oversized head, expressive large dark eyes, small gentle smile, soft clay-like shaded skin, detailed sculpted hair. Centered head-and-shoulders looking forward, full hair inside frame with breathing room, soft studio light and clean minimal backdrop. Cohesive with cute 3D character avatars, readable at 32px. No text, logo, watermark, collage, props, or border. Original fictional character, not a real likeness."
+    },
+    {
+      "file": "avatar-28.jpg",
+      "gender": "male",
+      "prompt": "Use case: stylized-concept. Single square CRM avatar portrait. One friendly fictional adult man with medium brown skin, neatly combed silver hair, short silver beard, plum sweater, butter yellow backdrop. Playful polished 3D toy animation, rounded oversized head, expressive large dark eyes, small gentle smile, soft clay-like shaded skin, detailed sculpted hair. Centered head-and-shoulders looking forward, full hair inside frame with breathing room, soft studio light and clean minimal backdrop. Cohesive with cute 3D character avatars, readable at 32px. No text, logo, watermark, collage, props, or border. Original fictional character, not a real likeness."
+    },
+    {
+      "file": "avatar-29.jpg",
+      "gender": "female",
+      "prompt": "Use case: stylized-concept. Single square CRM avatar portrait. One friendly fictional adult woman with medium brown skin, long black hair in a high bun, mustard sweater, pale blue backdrop. Playful polished 3D toy animation, rounded oversized head, expressive large dark eyes, small gentle smile, soft clay-like shaded skin, detailed sculpted hair. Centered head-and-shoulders looking forward, full hair inside frame with breathing room, soft studio light and clean minimal backdrop. Cohesive with cute 3D character avatars, readable at 32px. No text, logo, watermark, collage, props, or border. Original fictional character, not a real likeness."
+    },
+    {
+      "file": "avatar-30.jpg",
+      "gender": "female",
+      "prompt": "Use case: stylized-concept. Single square CRM avatar portrait. One friendly fictional adult woman with fair skin, straight blond chin-length bob, lavender sweatshirt, pale peach backdrop. Playful polished 3D toy animation, rounded oversized head, expressive large dark eyes, small gentle smile, soft clay-like shaded skin, detailed sculpted hair. Centered head-and-shoulders looking forward, full hair inside frame with breathing room, soft studio light and clean minimal backdrop. Cohesive with cute 3D character avatars, readable at 32px. No text, logo, watermark, collage, props, or border. Original fictional character, not a real likeness."
+    },
+    {
+      "file": "avatar-31.jpg",
+      "gender": "female",
+      "prompt": "Use case: stylized-concept. Single square CRM avatar portrait. One friendly fictional adult woman with olive skin, curly chestnut hair pulled up, round dark glasses, mint sweater, ivory backdrop. Playful polished 3D toy animation, rounded oversized head, expressive large dark eyes, small gentle smile, soft clay-like shaded skin, detailed sculpted hair. Centered head-and-shoulders looking forward, full hair inside frame with breathing room, soft studio light and clean minimal backdrop. Cohesive with cute 3D character avatars, readable at 32px. No text, logo, watermark, collage, props, or border. Original fictional character, not a real likeness."
+    },
+    {
+      "file": "avatar-32.jpg",
+      "gender": "female",
+      "prompt": "Use case: stylized-concept. Single square CRM avatar portrait. One friendly fictional adult woman with deep brown skin, long dark braids pulled back, teal t-shirt, pale coral backdrop. Playful polished 3D toy animation, rounded oversized head, expressive large dark eyes, small gentle smile, soft clay-like shaded skin, detailed sculpted hair. Centered head-and-shoulders looking forward, full hair inside frame with breathing room, soft studio light and clean minimal backdrop. Cohesive with cute 3D character avatars, readable at 32px. No text, logo, watermark, collage, props, or border. Original fictional character, not a real likeness."
+    },
+    {
+      "file": "avatar-33.jpg",
+      "gender": "female",
+      "prompt": "Use case: stylized-concept. Single square CRM avatar portrait. One friendly fictional adult woman with warm tan skin, short straight jet black bob, pale blue hoodie, butter yellow backdrop. Playful polished 3D toy animation, rounded oversized head, expressive large dark eyes, small gentle smile, soft clay-like shaded skin, detailed sculpted hair. Centered head-and-shoulders looking forward, full hair inside frame with breathing room, soft studio light and clean minimal backdrop. Cohesive with cute 3D character avatars, readable at 32px. No text, logo, watermark, collage, props, or border. Original fictional character, not a real likeness."
+    },
+    {
+      "file": "avatar-34.jpg",
+      "gender": "female",
+      "prompt": "Use case: stylized-concept. Single square CRM avatar portrait. One friendly fictional adult woman with light freckled skin, auburn hair in a loose ponytail, cream cardigan, lavender backdrop. Playful polished 3D toy animation, rounded oversized head, expressive large dark eyes, small gentle smile, soft clay-like shaded skin, detailed sculpted hair. Centered head-and-shoulders looking forward, full hair inside frame with breathing room, soft studio light and clean minimal backdrop. Cohesive with cute 3D character avatars, readable at 32px. No text, logo, watermark, collage, props, or border. Original fictional character, not a real likeness."
+    },
+    {
+      "file": "avatar-35.jpg",
+      "gender": "female",
+      "prompt": "Use case: stylized-concept. Single square CRM avatar portrait. One friendly fictional adult woman with medium brown skin, short natural black curls, clear glasses, rose pink sweatshirt, mint backdrop. Playful polished 3D toy animation, rounded oversized head, expressive large dark eyes, small gentle smile, soft clay-like shaded skin, detailed sculpted hair. Centered head-and-shoulders looking forward, full hair inside frame with breathing room, soft studio light and clean minimal backdrop. Cohesive with cute 3D character avatars, readable at 32px. No text, logo, watermark, collage, props, or border. Original fictional character, not a real likeness."
+    },
+    {
+      "file": "avatar-36.jpg",
+      "gender": "female",
+      "prompt": "Use case: stylized-concept. Single square CRM avatar portrait. One friendly fictional adult woman with fair skin, long silver hair, oval glasses, terracotta sweater, pale blue backdrop. Playful polished 3D toy animation, rounded oversized head, expressive large dark eyes, small gentle smile, soft clay-like shaded skin, detailed sculpted hair. Centered head-and-shoulders looking forward, full hair inside frame with breathing room, soft studio light and clean minimal backdrop. Cohesive with cute 3D character avatars, readable at 32px. No text, logo, watermark, collage, props, or border. Original fictional character, not a real likeness."
+    },
+    {
+      "file": "avatar-37.jpg",
+      "gender": "female",
+      "prompt": "Use case: stylized-concept. Single square CRM avatar portrait. One friendly fictional adult woman with olive skin, shoulder-length dark wavy hair and bangs, lavender t-shirt, peach backdrop. Playful polished 3D toy animation, rounded oversized head, expressive large dark eyes, small gentle smile, soft clay-like shaded skin, detailed sculpted hair. Centered head-and-shoulders looking forward, full hair inside frame with breathing room, soft studio light and clean minimal backdrop. Cohesive with cute 3D character avatars, readable at 32px. No text, logo, watermark, collage, props, or border. Original fictional character, not a real likeness."
+    },
+    {
+      "file": "avatar-38.jpg",
+      "gender": "female",
+      "prompt": "Use case: stylized-concept. Single square CRM avatar portrait. One friendly fictional adult woman with deep brown skin, short sculpted black locs, mustard cardigan, soft ivory backdrop. Playful polished 3D toy animation, rounded oversized head, expressive large dark eyes, small gentle smile, soft clay-like shaded skin, detailed sculpted hair. Centered head-and-shoulders looking forward, full hair inside frame with breathing room, soft studio light and clean minimal backdrop. Cohesive with cute 3D character avatars, readable at 32px. No text, logo, watermark, collage, props, or border. Original fictional character, not a real likeness."
+    },
+    {
+      "file": "avatar-39.jpg",
+      "gender": "female",
+      "prompt": "Use case: stylized-concept. Single square CRM avatar portrait. One friendly fictional adult woman with warm tan skin, long straight chestnut hair, forest green shirt, pale lilac backdrop. Playful polished 3D toy animation, rounded oversized head, expressive large dark eyes, small gentle smile, soft clay-like shaded skin, detailed sculpted hair. Centered head-and-shoulders looking forward, full hair inside frame with breathing room, soft studio light and clean minimal backdrop. Cohesive with cute 3D character avatars, readable at 32px. No text, logo, watermark, collage, props, or border. Original fictional character, not a real likeness."
+    },
+    {
+      "file": "avatar-40.jpg",
+      "gender": "female",
+      "prompt": "Use case: stylized-concept. Single square CRM avatar portrait. One friendly fictional adult woman with light skin, curly strawberry blond hair, round tortoiseshell glasses, navy sweater, pale yellow backdrop. Playful polished 3D toy animation, rounded oversized head, expressive large dark eyes, small gentle smile, soft clay-like shaded skin, detailed sculpted hair. Centered head-and-shoulders looking forward, full hair inside frame with breathing room, soft studio light and clean minimal backdrop. Cohesive with cute 3D character avatars, readable at 32px. No text, logo, watermark, collage, props, or border. Original fictional character, not a real likeness."
+    },
+    {
+      "file": "avatar-41.jpg",
+      "gender": "female",
+      "prompt": "Use case: stylized-concept. Single square CRM avatar portrait. One friendly fictional adult woman with medium brown skin, sleek black pixie cut, coral hoodie, powder blue backdrop. Playful polished 3D toy animation, rounded oversized head, expressive large dark eyes, small gentle smile, soft clay-like shaded skin, detailed sculpted hair. Centered head-and-shoulders looking forward, full hair inside frame with breathing room, soft studio light and clean minimal backdrop. Cohesive with cute 3D character avatars, readable at 32px. No text, logo, watermark, collage, props, or border. Original fictional character, not a real likeness."
+    },
+    {
+      "file": "avatar-42.jpg",
+      "gender": "female",
+      "prompt": "Use case: stylized-concept. Single square CRM avatar portrait. One friendly fictional adult woman with fair skin, short silver pixie hair, teal sweater, pale peach backdrop. Playful polished 3D toy animation, rounded oversized head, expressive large dark eyes, small gentle smile, soft clay-like shaded skin, detailed sculpted hair. Centered head-and-shoulders looking forward, full hair inside frame with breathing room, soft studio light and clean minimal backdrop. Cohesive with cute 3D character avatars, readable at 32px. No text, logo, watermark, collage, props, or border. Original fictional character, not a real likeness."
+    },
+    {
+      "file": "avatar-43.jpg",
+      "gender": "female",
+      "prompt": "Use case: stylized-concept. Single square CRM avatar portrait. One friendly fictional adult woman with deep brown skin, voluminous rounded natural curls, mint sweatshirt, butter yellow backdrop. Playful polished 3D toy animation, rounded oversized head, expressive large dark eyes, small gentle smile, soft clay-like shaded skin, detailed sculpted hair. Centered head-and-shoulders looking forward, full hair inside frame with breathing room, soft studio light and clean minimal backdrop. Cohesive with cute 3D character avatars, readable at 32px. No text, logo, watermark, collage, props, or border. Original fictional character, not a real likeness."
+    },
+    {
+      "file": "avatar-44.jpg",
+      "gender": "female",
+      "prompt": "Use case: stylized-concept. Single square CRM avatar portrait. One friendly fictional adult woman with olive skin, long black hair in a low ponytail, burgundy sweater, ivory backdrop. Playful polished 3D toy animation, rounded oversized head, expressive large dark eyes, small gentle smile, soft clay-like shaded skin, detailed sculpted hair. Centered head-and-shoulders looking forward, full hair inside frame with breathing room, soft studio light and clean minimal backdrop. Cohesive with cute 3D character avatars, readable at 32px. No text, logo, watermark, collage, props, or border. Original fictional character, not a real likeness."
+    },
+    {
+      "file": "avatar-45.jpg",
+      "gender": "female",
+      "prompt": "Use case: stylized-concept. Single square CRM avatar portrait. One friendly fictional adult woman with light tan skin, wavy honey blond shoulder-length hair, cream t-shirt, sage backdrop. Playful polished 3D toy animation, rounded oversized head, expressive large dark eyes, small gentle smile, soft clay-like shaded skin, detailed sculpted hair. Centered head-and-shoulders looking forward, full hair inside frame with breathing room, soft studio light and clean minimal backdrop. Cohesive with cute 3D character avatars, readable at 32px. No text, logo, watermark, collage, props, or border. Original fictional character, not a real likeness."
+    },
+    {
+      "file": "avatar-46.jpg",
+      "gender": "female",
+      "prompt": "Use case: stylized-concept. Single square CRM avatar portrait. One friendly fictional adult woman with fair skin, short brown bob and straight bangs, clear glasses, teal hoodie, pale lavender backdrop. Playful polished 3D toy animation, rounded oversized head, expressive large dark eyes, small gentle smile, soft clay-like shaded skin, detailed sculpted hair. Centered head-and-shoulders looking forward, full hair inside frame with breathing room, soft studio light and clean minimal backdrop. Cohesive with cute 3D character avatars, readable at 32px. No text, logo, watermark, collage, props, or border. Original fictional character, not a real likeness."
+    },
+    {
+      "file": "avatar-47.jpg",
+      "gender": "female",
+      "prompt": "Use case: stylized-concept. Single square CRM avatar portrait. One friendly fictional adult woman with warm medium brown skin, silver curls, lavender cardigan, pale blue backdrop. Playful polished 3D toy animation, rounded oversized head, expressive large dark eyes, small gentle smile, soft clay-like shaded skin, detailed sculpted hair. Centered head-and-shoulders looking forward, full hair inside frame with breathing room, soft studio light and clean minimal backdrop. Cohesive with cute 3D character avatars, readable at 32px. No text, logo, watermark, collage, props, or border. Original fictional character, not a real likeness."
+    },
+    {
+      "file": "avatar-48.jpg",
+      "gender": "female",
+      "prompt": "Use case: stylized-concept. Single square CRM avatar portrait. One friendly fictional adult woman with deep brown skin, sculpted braided updo, rust sweatshirt, pale mint backdrop. Playful polished 3D toy animation, rounded oversized head, expressive large dark eyes, small gentle smile, soft clay-like shaded skin, detailed sculpted hair. Centered head-and-shoulders looking forward, full hair inside frame with breathing room, soft studio light and clean minimal backdrop. Cohesive with cute 3D character avatars, readable at 32px. No text, logo, watermark, collage, props, or border. Original fictional character, not a real likeness."
+    },
+    {
+      "file": "avatar-49.jpg",
+      "gender": "female",
+      "prompt": "Use case: stylized-concept. Single square CRM avatar portrait. One friendly fictional adult woman with light skin, shoulder-length copper hair, round dark glasses, sage green shirt, ivory backdrop. Playful polished 3D toy animation, rounded oversized head, expressive large dark eyes, small gentle smile, soft clay-like shaded skin, detailed sculpted hair. Centered head-and-shoulders looking forward, full hair inside frame with breathing room, soft studio light and clean minimal backdrop. Cohesive with cute 3D character avatars, readable at 32px. No text, logo, watermark, collage, props, or border. Original fictional character, not a real likeness."
+    },
+    {
+      "file": "avatar-50.jpg",
+      "gender": "female",
+      "prompt": "Use case: stylized-concept. Single square CRM avatar portrait. One friendly fictional adult woman with olive skin, dark brown loose curls and small bun, pale pink sweater, dusty blue backdrop. Playful polished 3D toy animation, rounded oversized head, expressive large dark eyes, small gentle smile, soft clay-like shaded skin, detailed sculpted hair. Centered head-and-shoulders looking forward, full hair inside frame with breathing room, soft studio light and clean minimal backdrop. Cohesive with cute 3D character avatars, readable at 32px. No text, logo, watermark, collage, props, or border. Original fictional character, not a real likeness."
+    }
+  ]
+}

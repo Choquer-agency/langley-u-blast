@@ -1,0 +1,19 @@
+---
+import PolishedShader from "./ui/old-television-shader";
+import ActionLink from "./ActionLink.astro";
+---
+<div class="cta-frame">
+  <section class="zone footcta" id="book-your-visit">
+    <div class="cta-shader" aria-hidden="true"><PolishedShader client:visible /></div>
+    <div class="headrow">
+      <div class="eyebrow">Book your visit</div>
+      <span class="mini">Langley, BC</span>
+    </div>
+    <div class="headrow">
+      <h2>Ready to get blasting?</h2>
+      <div class="actions">
+        <ActionLink href="/book/" label="Book a time slot" />
+      </div>
+    </div>
+  </section>
+</div>

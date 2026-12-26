@@ -1,0 +1,67 @@
+---
+import { getImage } from "astro:assets";
+import ActionLink from "./ActionLink.astro";
+const { page } = Astro.props;
+const home = page.id === 1;
+const booking = page.id === 21;
+const photos = import.meta.glob<{default: ImageMetadata}>("../../assets/photography/S*.webp");
+const source = (await photos["../.." + page.image]()).default;
+const mobileImages = await Promise.all([640, 960].filter(width => width < source.width).map(width => getImage({src: source, width, format: "webp", quality: 80})));
+const srcset = [...mobileImages.map(image => image.src + " " + image.attributes.width + "w"), page.image + " " + source.width + "w"].join(", ");
+const intro = home ? "Reserve a cabinet for 30 minutes to five hours. Or bring your parts to the shop and let our crew do the blasting." : page.intro;
+---
+<section class:list={["site-hero", home ? "hero" : "interior-hero", booking && "reservation-hero"]}>
+  <div class={home ? "heroCopy" : "interior-copy"}>
+    <div class="eyebrow">{home ? "DIY cabinets & staffed blasting" : booking ? "Reservations" : page.label}</div>
+    <h1>{home ? <>Sandblasting <br />in Langley, BC.</> : page.title}</h1>
+    <p>{intro}</p>
+    {!booking && <div class="actions"><ActionLink href={page.action.href} label={page.action.label} /></div>}
+  </div>
+  <img src={page.image} srcset={srcset} sizes="100vw" fetchpriority="high" alt={page.caption} class={home ? undefined : "interior-photo"} loading="eager" decoding="async" />
+  {home && <>
+    <video muted loop playsinline poster={page.image} id="hero-video"><source src="/assets/hero/ublast-hero-10s-4shot-h264.mp4" type="video/mp4" /></video>
+    <button type="button" class="videobtn" aria-label="Play hero video">▶</button>
+  </>}
+</section>
+
+<style>
+  .interior-hero {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    align-items: flex-end;
+    min-height: clamp(410px, 39vw, 660px);
+    padding: max(108px, 7vw) var(--pad) clamp(52px, 6vw, 96px);
+    background: #09182c;
+    color: white;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 32px 100%, 0 calc(100% - 32px));
+  }
+  .interior-photo {
+    position: absolute;
+    inset: 0 0 0 auto;
+    width: 85%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 68% center;
+    z-index: -2;
+  }
+  .interior-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(90deg, #09182c 15%, #09182ced 27%, #09182cc7 43%, #09182c54 63%, transparent 82%);
+  }
+  .interior-copy { width: min(52%, 760px); }
+  .interior-copy h1 { font-size: clamp(44px, 5.5vw, 96px); line-height: 1.02; text-wrap: balance; }
+  .interior-copy p { max-width: 46ch; margin-block: 16px; }
+  .reservation-hero { min-height: clamp(300px, 27vw, 430px); }
+  @media (max-width: 700px) {
+    .interior-hero { padding: clamp(150px, 42vw, 220px) 22px 40px; min-height: 0; }
+    .interior-photo { width: 100%; object-position: 70% 32%; }
+    .interior-hero::before { background: linear-gradient(0deg, #071628 0%, #071628ed 25%, #071628be 52%, #07162818 86%); }
+    .interior-copy { width: 100%; }
+    .interior-copy h1 { font-size: clamp(37px, 8.8vw, 58px); }
+    .reservation-hero { padding-top: 95px; }
+  }
+</style>

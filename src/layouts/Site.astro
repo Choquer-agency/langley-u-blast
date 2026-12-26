@@ -1,0 +1,52 @@
+---
+import "../styles/global.css";
+import Hero from "../components/Hero.astro";
+import BookingCTA from "../components/BookingCTA.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+const { page } = Astro.props;
+const shop = {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  name: "Langley U-Blast",
+  url: "https://ublast.ca/",
+  telephone: "+16045300866",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "20677 Langley By-Pass",
+    addressLocality: "Langley",
+    addressRegion: "BC",
+    postalCode: "V3A 5E8",
+    addressCountry: "CA",
+  },
+};
+---
+
+<!doctype html>
+<html lang="en-CA">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content={page.intro} />
+    <link rel="canonical" href={new URL(page.path, Astro.site)} />
+    <link rel="icon" href="/assets/site/u-blast-icon.png" />
+    <title>{page.title} | Langley U-Blast</title>
+    <link rel="stylesheet" href="/assets/site/site.css?v=sitewide-grain" />
+    <script is:inline defer src="/assets/site/site.js?v=mobile-frame"></script>
+    <script is:inline defer src="/assets/analytics.js?v=journey"></script>
+    {page.id === 1 && (
+      <>
+        <script type="application/ld+json" set:html={JSON.stringify(shop)} />
+      </>
+    )}
+  </head>
+  <body id="page-top" tabindex="-1">
+    <Header />
+    <main id="main">
+      <div class="hero-frame"><Hero page={page} /></div>
+      <slot />
+      <BookingCTA />
+    </main>
+    <Footer />
+  </body>
+</html>

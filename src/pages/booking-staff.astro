@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en-CA">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Staff calendar · Langley U-Blast</title>
+    <style is:global>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        font: 16px/1.5 system-ui;
+        background: #f5f4ef;
+        color: #1a2024;
+        margin: 0;
+      }
+      main {
+        max-width: 920px;
+        margin: auto;
+        padding: 24px;
+      }
+      button,
+      input,
+      select {
+        font: inherit;
+        padding: 8px;
+        border: 1px solid #999;
+        border-radius: 3px;
+      }
+      button {
+        background: #242a2d;
+        color: #fff;
+        cursor: pointer;
+      }
+      label {
+        display: inline-grid;
+        gap: 3px;
+        margin: 4px;
+      }
+      article,
+      fieldset {
+        padding: 16px;
+        border: 1px solid #bbb;
+        background: white;
+        margin: 14px 0;
+      }
+      article p {
+        margin: 6px 0;
+      }
+      button {
+        margin: 3px;
+      }
+      #msg {
+        font-weight: bold;
+      }
+      @media(max-width:620px) {
+        main {padding:16px;}
+        fieldset, input, select {min-width:0;max-width:100%;}
+        article {overflow-wrap:anywhere;}
+        button,input,select {min-height:44px;}
+        label {display:grid;}
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <a href="/crm/calendar/">Open CRM booking calendar →</a>
+      <h1>Staff calendar</h1>
+      <form id="auth">
+        <label>
+          Local staff password
+          <input type="password" id="key" required />
+        </label>
+        <button>Open calendar</button>
+      </form>
+      <section id="desk" hidden>
+        <label>
+          Langley date
+          <input id="day" type="date" />
+        </label>
+        <button id="reload">Refresh</button>
+        <button id="logout">Sign out</button>
+        <div id="rows"></div>
+        <form id="block">
+          <fieldset>
+            <legend>Block a resource</legend>
+            <label>
+              Resource
+              <select name="resource">
+                <option>C1</option>
+                <option>C2</option>
+                <option>C3</option>
+                <option>C4</option>
+                <option>C5</option>
+                <option>C6</option>
+                <option>intake</option>
+              </select>
+            </label>
+            <label>
+              Start
+              <input type="datetime-local" name="start" required />
+            </label>
+            <label>
+              End
+              <input type="datetime-local" name="end" required />
+            </label>
+            <button>Save block</button>
+          </fieldset>
+        </form>
+      </section>
+      <p id="msg" role="status"></p>
+    </main>
+    <script is:inline>
+      const $ = (id) => document.getElementById(id);
+      let password = "";
+      $("day").value = new Intl.DateTimeFormat("en-CA", {
+        timeZone: "America/Vancouver",
+        year: "numeric",
+        month: "2-digit",
+        day: "2-digit",
+      }).format(new Date());
+      async function post(route, p) {
+        const r = await fetch("/api/" + route, {
+            method: "POST",
+            headers: {
+              Authorization: "Bearer " + password,
+              "Content-Type": "application/json",
+            },
+            body: JSON.stringify(p),
+          }),
+          d = await r.json();
+        if (!r.ok) throw Error(d.error);
+        return d;
+      }
+      function element(tag, txt) {
+        const n = document.createElement(tag);
+        n.textContent = txt;
+        return n;
+      }
+      async function load() {
+        try {
+          const rows = await post("staff/calendar", { day: $("day").value });
+          $("rows").replaceChildren();
+          $("auth").hidden = true;
+          $("desk").hidden = false;
+          $("msg").textContent = rows.length
+            ? ""
+            : "No appointments or blocks for this date.";
+          for (const row of rows) {
+            const a = element("article", ""),
+              title = element(
+                "strong",
+                row.start.slice(11, 16) +
+                  "–" +
+                  row.end.slice(11, 16) +
+                  " · " +
+                  row.resource +
+                  " · " +
+                  row.status,
+              );
+            a.append(title);
+            if (row.kind)
+              a.append(
+                element(
+                  "p",
+                  (row.kind === "dropoff" ? "Drop-off" : "DIY") +
+                    " · " +
+                    row.name +
+                    " · " +
+                    row.contact,
+                ),
+                element("p", row.item),
+              );
+            if (row.kind === "dropoff")
+              a.append(
+                element(
+                  "p",
+                  "Pickup requested: " +
+                    (row.requested || "flexible") +
+                    " · Confirmed: " +
+                    (row.confirmed || "pending"),
+                ),
+              );
+            if (row.status !== "cancelled") {
+              const when = document.createElement("input");
+              when.type = "datetime-local";
+              when.setAttribute("aria-label", "New appointment or pickup time");
+              if (row.kind) a.append(when);
+              function action(label, route, fields) {
+                const b = element("button", label);
+                b.onclick = async () => {
+                  if (!confirm(label + "?")) return;
+                  try {
+                    await post(route, { token: row.token, ...fields() });
+                    await load();
+                  } catch (e) {
+                    $("msg").textContent = e.message;
+                  }
+                };
+                a.append(b);
+              }
+              if (row.kind) {
+                action("Move appointment", "booking/move", () => ({
+                  start: when.value,
+                }));
+                if (row.kind === "dropoff")
+                  action("Confirm pickup", "staff/pickup", () => ({
+                    time: when.value,
+                  }));
+                action("Cancel appointment", "booking/cancel", () => ({}));
+              } else action("Release block", "staff/release", () => ({}));
+            }
+            $("rows").append(a);
+          }
+        } catch (e) {
+          $("msg").textContent = e.message;
+        }
+      }
+      $("auth").onsubmit = (e) => {
+        e.preventDefault();
+        password = $("key").value;
+        $("key").value = "";
+        load();
+      };
+      $("logout").onclick = () => location.reload();
+      $("reload").onclick = load;
+      $("day").onchange = load;
+      $("block").onsubmit = async (e) => {
+        e.preventDefault();
+        try {
+          await post("staff/block", Object.fromEntries(new FormData(e.target)));
+          await load();
+        } catch (err) {
+          $("msg").textContent = err.message;
+        }
+      };
+    </script>
+  </body>
+</html>

@@ -1,0 +1,18 @@
+---
+import { Image } from "astro:assets";
+import captions from "../../assets/section-photos/captions.json";
+interface Props { photo: keyof typeof captions; id?: string; }
+const { photo, id } = Astro.props;
+const photos = import.meta.glob<{default: ImageMetadata}>("../../assets/section-photos/*.webp");
+const image = (await photos["../../assets/section-photos/" + photo + ".webp"]()).default;
+---
+<section class="zone photo-section" id={id}>
+  <div class="copy"><slot /></div>
+  <Image src={image} alt={captions[photo]} widths={[400,720,1080]} sizes="(max-width: 750px) 90vw, 40vw" loading="lazy" decoding="async" />
+</section>
+<style>
+  .photo-section { display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,1fr); gap:clamp(32px,5vw,88px); align-items:center; }
+  .copy :global(h2) { margin-bottom:24px; }
+  .photo-section img { display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; clip-path:polygon(0 0,calc(100% - 28px) 0,100% 28px,100% 100%,0 100%); }
+  @media(max-width:750px){ .photo-section {grid-template-columns:1fr;gap:24px;} .photo-section img {aspect-ratio:16/9;} }
+</style>

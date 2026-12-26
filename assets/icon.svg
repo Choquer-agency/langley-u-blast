@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#db2777"/>
-  <text x="32" y="32" dy="0.35em" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="26" font-weight="600" fill="#ffffff">LU</text>
+  <title>Langley U-Blast</title>
+  <path fill="#e93126" d="M0 0h64v64H12L0 52z"/>
+  <path fill="#fff" d="M13 13h10v29h7V13h10v32l-7 7H20l-7-7zM47 13h7v39h-7z"/>
 </svg>

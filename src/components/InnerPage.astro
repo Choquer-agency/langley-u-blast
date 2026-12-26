@@ -1,0 +1,91 @@
+---
+import ActionLink from "./ActionLink.astro";
+import {serviceGuides} from "../data/service-guides.js";
+import Related from "./Related.astro";
+import PhotoSection from "./PhotoSection.astro";
+import Gallery from "./Gallery.astro";
+const { page } = Astro.props;
+const guide = serviceGuides[page.id];
+const questionPhoto = ("S" + String(page.id).padStart(2, "0")) as keyof typeof import("../../assets/section-photos/captions.json");
+const rates = [
+  {
+    name: "DIY cabinet",
+    terms: "15-minute minimum · 5-minute billing",
+    rate: 78, href: "/book/?path=diy", action: "Reserve a cabinet",
+  },
+  {
+    name: "Staffed cabinet",
+    terms: "15-minute minimum · 5-minute billing",
+    rate: 104, href: "/book/?path=dropoff", action: "Book a drop-off",
+  },
+  {
+    name: "Staffed Big Bay",
+    terms: "30-minute minimum · 10-minute billing",
+    rate: 205, href: "/contact/", action: "Check Big Bay fit",
+  },
+];
+---
+
+{page.id === 21 ? (
+  <section class="book">
+    <iframe
+      title="Book a visit"
+      id="booking-widget"
+      src="/booking-widget/"
+    ></iframe>
+  </section>
+) : (
+  <>
+    {page.id === 14 && (
+      <div class="zone">
+        <div class="eyebrow">Published shop rates</div>
+        {rates.map((r) => (
+          <div class="rate">
+            <div>
+              <h3>{r.name}</h3>
+              <span>{r.terms}</span>
+            </div>
+            <div class="rate-action"><ActionLink href={r.href} label={r.action} /><strong>${r.rate}/hr</strong></div>
+          </div>
+        ))}
+      </div>
+    )}
+    {page.id === 16 && (
+      <div class="zone">
+        <Gallery />
+      </div>
+    )}
+    {page.id === 20 && (
+      <PhotoSection photo="contact">
+        <h2>Speak with the shop</h2>
+        <p>
+          <a href="tel:+16045300866">604-530-0866</a>
+          <br />
+          <a href="mailto:info@ublast.ca">info@ublast.ca</a>
+        </p>
+      </PhotoSection>
+    )}
+    {page.id === 22 && (
+      <PhotoSection photo="privacy">
+        <h2>Website usage</h2>
+        <p>
+          Aggregate counts of page visits and booking interactions help the shop
+          understand which services visitors need. These counts exclude personal
+          contact details and project descriptions. When you book, the shop can also see the referring website, landing page, recent pages visited in this browser tab and the page where you submitted the booking. This information is linked to your booking. The site skips this tracking when your browser sends a Do Not Track or Global Privacy Control signal.
+        </p>
+      </PhotoSection>
+    )}
+    {guide && <section class="zone guide"><h2>{guide[0]}</h2><ol>{guide[1].map(([title,copy]) => <li><h3>{title}</h3><p>{copy}</p></li>)}</ol></section>}
+    {page.id === 2 && <Related page={page} />}
+    <PhotoSection photo={questionPhoto} id="what-to-know">
+      <h2>What to know</h2>
+      {page.questions.map((q) => (
+        <details open>
+          <summary>{q.title}</summary>
+          <p>{q.copy}</p>
+        </details>
+      ))}
+    </PhotoSection>
+    {page.id !== 2 && <Related page={page} />}
+  </>
+)}

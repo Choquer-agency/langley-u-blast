@@ -1,0 +1,7 @@
+---
+import Workspace from "../../../Choquer-CRM/src/BookingWorkspace.jsx";
+export function getStaticPaths() {
+  return [{params: {view: undefined}}, {params: {view: "calendar"}}];
+}
+---
+<!doctype html><html lang="en-CA"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width"/><meta name="robots" content="noindex,nofollow"/><title>Booking CRM · Langley U-Blast</title></head><body><Workspace client:load calendar={Astro.params.view === "calendar"}/></body></html>

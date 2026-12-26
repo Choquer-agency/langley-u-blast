@@ -1,0 +1,63 @@
+---
+import { pageById } from "../data/pages.js";
+import ServiceSymbol from "./ui/ServiceSymbol";
+const services = ([
+  { key: "diy", id: 3, heading: "Bring your parts. Work at your pace." },
+  { key: "dropoff", id: 4, heading: "Leave the blasting to us." },
+  { key: "bigbay", id: 5, heading: "Room for larger projects." },
+] as const).map(service => {
+  const page = pageById.get(service.id);
+  const staffed = service.key === "dropoff";
+  return { ...service, page,
+    image: staffed ? "/assets/shop/glass-bead.jpg" : page.image,
+    alt: staffed ? "Glass-bead finish on a Mercury part from the shop gallery" : page.caption,
+  };
+});
+---
+
+<div class="service-picker">
+  <div class="service-choices">
+    {services.map(({ key, heading, page, image, alt }, index) => (
+      <div class="service-row">
+        <button
+          type="button"
+          class="service-choice"
+          data-tab={key}
+          aria-expanded={index === 0 ? "true" : "false"}
+          aria-controls={"panel-" + key}
+        >
+          <ServiceSymbol name={key} placement="home" />
+          {page.label}
+          <span aria-hidden="true"></span>
+        </button>
+        <div id={"panel-" + key} class="service-detail" hidden={index !== 0}>
+          <div class="service-inline-photo">
+            <img
+              src={image}
+              alt={alt}
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <h3>{heading}</h3>
+          <p>{page.intro}</p>
+          <a class="textlink" href={page.path}>
+            Explore {page.label} ↗
+          </a>
+        </div>
+      </div>
+    ))}
+  </div>
+  <div class="service-stage">
+    {services.map(({ key, image, alt }, index) => (
+      <div id={"image-" + key} hidden={index !== 0}>
+        <img
+          src={image}
+          alt={alt}
+          loading="lazy"
+          decoding="async"
+        />
+      </div>
+    ))}
+  </div>
+</div>

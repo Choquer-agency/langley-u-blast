@@ -1,0 +1,24 @@
+---
+import PolishedShader from "./ui/old-television-shader";
+import { pageById } from "../data/pages.js";
+const { page } = Astro.props;
+---
+
+<section class="zone dark" id="explore-the-shop">
+  <div class="cta-shader" aria-hidden="true"><PolishedShader tone="midnight" client:visible /></div>
+  <div class="eyebrow">Explore the shop</div>
+  <div class="split">
+    <h2>{page.id === 2 ? "Services and capabilities" : "Plan your visit."}</h2>
+    <div class="list">
+      {page.related.map((id) => {
+        const item = pageById.get(id);
+        return (
+          <a href={item.path}>
+            {item.label}
+            <span>↗</span>
+          </a>
+        );
+      })}
+    </div>
+  </div>
+</section>

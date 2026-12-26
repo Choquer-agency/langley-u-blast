@@ -1,0 +1,71 @@
+---
+import PolishedShader from "./ui/old-television-shader";
+import ActionLink from "./ActionLink.astro";
+---
+<section id="how-the-shop-works" class="visit-story">
+  <div class="cta-shader" aria-hidden="true"><PolishedShader tone="midnight" client:visible /></div>
+  <h2>How the shop works.</h2>
+  <div class="visit-track">
+    <div class="visit-stage">
+      <article class="visit-slide">
+        <div class="visit-photo">
+          <img
+            src="/assets/photography/story-measure.webp?v=corrected-scale"
+            alt="A tape measure beside a metal bracket on a bench mat"
+            class=""
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+        <div class="visit-copy">
+          <div class="eyebrow">Before your visit</div>
+          <h3>Measure your part.</h3>
+          <p>
+            Measure its length, width and height, including anything that sticks
+            out. Check the cabinet opening before making the drive.
+          </p>
+          <ActionLink href="/the-shop-tour/" label="Check cabinet fit" />
+        </div>
+      </article>
+      <article class="visit-slide">
+        <div class="visit-photo">
+          <img
+            src="/assets/photography/story-choose.webp"
+            alt="A visitor and attendant beside a closed blasting cabinet"
+            class=""
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+        <div class="visit-copy">
+          <div class="eyebrow">At the shop</div>
+          <h3>Choose your cabinet.</h3>
+          <p>
+            Show the crew what you brought and point out any surfaces to preserve. They can match your finish to a loaded cabinet and walk you through your first session.
+          </p>
+          <ActionLink href="/the-shop/" label="Explore DIY blasting" />
+        </div>
+      </article>
+      <article class="visit-slide">
+        <div class="visit-photo">
+          <img
+            src="/assets/photography/S11.webp"
+            alt="Matte aluminum pump cover on a navy shop cloth"
+            class=""
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+        <div class="visit-copy">
+          <div class="eyebrow">After blasting</div>
+          <h3>Inspect the finish.</h3>
+          <p>
+            Look over the part with the crew. A surface prepared for paint feels
+            different from a satin glass-bead finish.
+          </p>
+          <ActionLink href="/media-types/" label="Compare finishes" />
+        </div>
+      </article>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,11 @@
+{
+  "hero": "/assets/generated/hero.webp",
+  "cabinet": "/assets/generated/cabinet.webp",
+  "staff": "/assets/generated/parts.webp",
+  "bay": "/assets/generated/bay.webp",
+  "parts": "/assets/generated/parts.webp",
+  "etch": "/assets/generated/glass.webp",
+  "media": "/assets/generated/media.webp",
+  "walnut": "/assets/generated/media.webp",
+  "soda": "/assets/generated/wood.webp"
+}
